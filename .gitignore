@@ -1,0 +1,6 @@
+.venv/
+modeller/
+cache/
+Undertekster/
+__pycache__/
+*.part
